@@ -1,0 +1,193 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>MCQ Exam · BNC70122</title><style>
+:root{color-scheme:dark;--c:#00f5ff;--m:#ff2bd6;--g:#39ff88;--r:#ff3860;--bg:#070714;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(135deg,#070714,#14072b,#04202b);background-size:300% 300%;animation:bg 14s ease infinite;color:#e8f0ff;font-family:system-ui,sans-serif}
+@keyframes bg{50%{background-position:100% 50%}}
+body:before{content:"";position:fixed;inset:0;background:repeating-linear-gradient(0deg,#0000 0 3px,#00f5ff08 3px 4px);pointer-events:none}
+.w{max-width:680px;margin:auto;padding:16px;position:relative}
+h1{font-size:1.7rem;text-align:center;margin:10px 0 4px;background:linear-gradient(90deg,var(--c),var(--m),var(--g),var(--c));background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:bg 5s linear infinite;filter:drop-shadow(0 0 10px #00f5ff88)}
+.sub{text-align:center;opacity:.7;font-size:.85rem;margin-bottom:18px}
+.card{background:#10102aCC;border:1px solid #00f5ff55;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 0 18px #00f5ff33,inset 0 0 20px #ff2bd611;animation:in .4s}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip,.btn,.opt{font:inherit;color:inherit;cursor:pointer;border-radius:12px;border:1px solid #ffffff33;background:#ffffff0d;transition:.2s}
+.chip{padding:9px 13px;font-size:.85rem}.chip.on{border-color:var(--m);background:#ff2bd633;box-shadow:0 0 14px var(--m)}
+.btn{padding:14px;width:100%;font-weight:700;font-size:1rem;border-color:var(--c);background:linear-gradient(90deg,#00f5ff33,#ff2bd633);box-shadow:0 0 16px #00f5ff66;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 28px var(--m)}}
+.btn:active,.chip:active{transform:scale(.96)}
+.row{display:flex;justify-content:space-between;font-size:.85rem;margin-bottom:8px;gap:8px}
+.bar{height:8px;border-radius:9px;background:#ffffff18;overflow:hidden;margin-bottom:12px}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--c),var(--m));box-shadow:0 0 10px var(--c);transition:width .4s}
+.q{font-size:1.1rem;line-height:1.45;margin:6px 0 14px;font-weight:600}
+.opt{display:block;width:100%;text-align:left;padding:13px 14px;margin:9px 0;font-size:.98rem}
+.opt:hover{border-color:var(--c);box-shadow:0 0 12px #00f5ff77}
+.opt.ok{border-color:var(--g);background:#39ff8826;box-shadow:0 0 18px var(--g);animation:pop .4s}
+.opt.no{border-color:var(--r);background:#ff386026;box-shadow:0 0 18px var(--r);animation:shake .4s}
+@keyframes pop{50%{transform:scale(1.04)}}@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.tag{font-size:.75rem;color:var(--c);letter-spacing:1px}
+.ring{width:150px;height:150px;border-radius:50%;margin:10px auto;display:grid;place-items:center;font-size:2rem;font-weight:800;box-shadow:0 0 30px var(--m)}
+.ring b{width:122px;height:122px;border-radius:50%;background:#0a0a1e;display:grid;place-items:center}
+.rv{border-left:3px solid var(--r);padding:6px 10px;margin:10px 0;font-size:.9rem}.rv em{color:var(--g);font-style:normal}.rv s{color:var(--r)}
+.hide{display:none}
+#cubes{position:fixed;inset:0;perspective:700px;pointer-events:none;overflow:hidden}
+.cube{position:absolute;width:50px;height:50px;transform-style:preserve-3d;animation:cs 14s linear infinite,fl 7s ease-in-out infinite alternate;opacity:.7}
+.cube i{position:absolute;inset:0;border:1.5px solid var(--c);background:#00f5ff0d;box-shadow:0 0 14px var(--c),inset 0 0 14px #ff2bd655}
+.cube i:nth-child(1){transform:translateZ(25px)}.cube i:nth-child(2){transform:rotateY(180deg) translateZ(25px)}.cube i:nth-child(3){transform:rotateY(90deg) translateZ(25px)}.cube i:nth-child(4){transform:rotateY(-90deg) translateZ(25px)}.cube i:nth-child(5){transform:rotateX(90deg) translateZ(25px)}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(25px)}
+@keyframes cs{to{transform:rotateX(360deg) rotateY(720deg)}}@keyframes fl{50%{margin-top:-40px}}
+h1{animation:bg 5s linear infinite,sway 5s ease-in-out infinite}@keyframes sway{0%,100%{transform:perspective(600px) rotateX(14deg) rotateY(-8deg)}50%{transform:perspective(600px) rotateX(4deg) rotateY(8deg)}}
+.card{transition:transform .15s;transform-style:preserve-3d}
+@keyframes flip{from{opacity:0;transform:perspective(900px) rotateY(-75deg) translateZ(-80px)}}
+#opts{perspective:800px}
+.opt{box-shadow:0 5px 0 #000a;animation:optin .55s backwards}
+.opt:nth-child(2){animation-delay:.08s}.opt:nth-child(3){animation-delay:.16s}.opt:nth-child(4){animation-delay:.24s}
+@keyframes optin{from{opacity:0;transform:rotateX(-90deg) translateZ(-60px)}}
+.opt:hover{transform:translateZ(25px) rotateX(-4deg) scale(1.02)}
+.opt:active{transform:translateY(5px);box-shadow:0 0 0 #000}
+.opt.ok{animation:spin3 .7s}@keyframes spin3{50%{transform:rotateY(180deg) scale(1.08)}to{transform:rotateY(360deg)}}
+.opt.no{animation:shake .4s}
+@keyframes pulse{50%{box-shadow:0 6px 0 #5a0a55,0 0 30px var(--m)}}
+.btn{box-shadow:0 6px 0 #0a4a66,0 0 22px #00f5ff88}.btn:active{animation:none;transform:translateY(5px);box-shadow:0 1px 0 #0a4a66}
+.ring{animation:ringin 1.2s cubic-bezier(.2,.9,.3,1.2)}@keyframes ringin{from{transform:rotateY(720deg) scale(0)}}
+</style></head><body><div class="w">
+<div id="cubes"></div><h1>⚡ MCQ EXAM ⚡</h1><div class="sub">Security Audit & Compliance · BNC70122 · 100 MCQs</div>
+<div id="home" class="card"><div class="tag">CHOOSE MODULE</div><div class="chips" id="chips" style="margin:10px 0 14px"></div>
+<div class="chips" style="margin-bottom:14px"><button class="chip on" id="sh">🔀 Shuffle: ON</button><button class="chip" id="ten">🎯 Quick 20</button></div>
+<button class="btn" id="go">▶ START</button><p class="sub" id="best" style="margin:12px 0 0"></p></div>
+<div id="quiz" class="card hide"><div class="row"><span id="cnt"></span><span id="sc"></span><span id="stk"></span></div><div class="bar"><i id="pb"></i></div>
+<div class="tag" id="mod"></div><div class="q" id="q"></div><div id="opts"></div><button class="btn hide" id="nx" style="margin-top:8px">NEXT ➜</button></div>
+<div id="res" class="card hide"></div></div>
+<script>
+const R=`Father of modern internal auditing?|Lawrence Sawyer|Stuart Tyrnauer|John Hughes|Pioosh Kundu
+Which body develops standards for the internal audit profession?|ISACA|IIA|NIST|IEEE
+CBOK stands for:|Common Body of Knowledge|Central Board of Knowledge|Common Business Operations Kit|Certified Body of Knowledge
+Which is a function of an auditor?|Detect fraud|Design products|Sell shares|Set salaries
+Auditor independence means:|Freedom from undue influence|Keeping all records secret from everyone|Working without standards|Avoiding evidence
+Which is NOT an IIA Code of Ethics principle?|Integrity|Objectivity|Confidentiality|Profit maximization
+The IIA Code of Ethics aims to:|Promote ethical culture in internal auditing|Increase sales|Replace laws|Manage hardware
+Impartial judgement is associated with:|Integrity|Objectivity|Competency|Confidentiality
+Protecting information obtained during an audit is:|Confidentiality|Innovation|Profitability|Availability
+The main purpose of an IT audit is to assess whether IT systems are:|Reliable, secure and effective|Profitable only|Newly purchased|Used for marketing
+Three audit types named in the material are:|Internal, external and IRS|Financial, forensic and tax|Operational, quality and safety|Network, system and cloud
+An IT auditor examines:|IT infrastructure, applications, data, policies and processes|Only furniture|Only attendance|Only advertisements
+IT auditing helps mitigate:|Data destruction|Data tampering|System outages|All of these
+Comparison of innovation with competitors is:|Technological position audit|Innovative comparison audit|Systems development audit|Facilities audit
+An audit of current and future technology needs is:|Technological position audit|External audit|Compliance audit|Payroll audit
+Systems and applications audit checks whether systems are:|Controlled, reliable, efficient and secure|Cheap only|Popular only|New only
+Audit of application processing during disruption is:|Information processing facilities audit|Technological position audit|IRS audit|Payroll audit
+EDPAA later became:|IIA|ISACA|NIST|CSA
+ISACA provides:|Guidance, benchmarks and governance tools|Hardware repair only|Loans|Operating systems
+Which IIA principle requires professional knowledge and skills?|Integrity|Objectivity|Competency|Confidentiality
+COBIT stands for:|Control Objectives for Information and Related Technology|Computer Operations and Business Integration Tool|Central Objectives for IT|Control Organization for Business Information
+COBIT was developed by:|NIST|ISACA|IIA|ISO
+COBIT mainly connects IT initiatives with:|Business requirements|Social media|Hardware vendors|Employee attendance
+How many COBIT domains are described?|Two|Three|Four|Seven
+IT direction, architecture, investment and risk assessment belong to:|Plan and Organize|Acquire and Implement|Deliver and Support|Monitor and Evaluate
+Managing changes and implementing IT solutions belong to:|Plan and Organize|Acquire and Implement|Deliver and Support|Monitor and Evaluate
+Service levels, system security and user support belong to:|Plan and Organize|Acquire and Implement|Deliver and Support|Monitor and Evaluate
+Independent assurance and monitoring belong to:|Plan and Organize|Acquire and Implement|Deliver and Support|Monitor and Evaluate
+How many key COBIT 5 principles are listed?|Three|Four|Five|Seven
+The first COBIT 5 principle is:|Meeting Stakeholder Needs|End-to-End Coverage|Holistic Approach|Separate Governance
+Covering the whole enterprise is:|Meeting Stakeholder Needs|Covering the Enterprise End-to-End|Single Integrated Framework|Holistic Approach
+Separating strategic governance from execution is:|Holistic Approach|Meeting Stakeholder Needs|Separating Governance from Management|End-to-End Coverage
+How many governance aspects are identified?|Five|Six|Seven|Eight
+Which is a governance aspect?|People, Skills and Competencies|Product pricing|Sales commission|Office decoration
+In COBIT, control includes:|Policies, procedures, practices and structures|Only a firewall|A financial statement|Employee names
+An IT control objective defines:|Acceptable result for a particular IT operation|Annual profit|Number of employees|Software price
+ISO/IEC 31000:2018 relates to:|Risk management|Payment cards|Healthcare privacy|Financial disclosure
+ISO/IEC 27001 relates to:|Information security management systems|Payroll|Marketing|Physical construction
+A common COBIT language helps communication among:|IT professionals, executives and auditors|Only customers|Only developers|Only suppliers
+User education and IT service support are in:|Plan and Organize|Acquire and Implement|Deliver and Support|Monitor and Evaluate
+NIST stands for:|National Institute of Standards and Technology|National Information Security Team|Network Institute for Systems Testing|National Internet Standards Tribunal
+The NIST guidance discussed replaces:|NIST SP 800-42|NIST SP 800-53|ISO 27001|COBIT 5
+NIST assessment guidance helps organizations:|Plan testing, analyze findings and develop mitigation strategies|Manage payroll|Design websites|Replace all policies
+How many broad categories of technical assessment techniques are described?|Two|Three|Four|Five
+Which is a review technique?|Documentation review|Password cracking|Penetration testing|Social engineering
+Review techniques are generally:|Passive examination techniques|Destructive attacks|Financial calculations|External attacks
+Documentation review checks whether policies are:|Current and comprehensive|Profitable|Physically secure|Always implemented correctly
+A limitation of documentation review is that it:|Does not prove controls are implemented properly|Always damages systems|Cannot review policies|Requires password cracking
+Log review checks whether controls:|Record appropriate information and follow log policies|Delete all records|Increase bandwidth|Install operating systems
+Authentication logs may record:|Successful and failed login attempts|Printer toner|Room temperature|Sales totals
+A ruleset is:|A collection of rules or signatures for traffic or system activity|Employee holiday list|Power supply|Software license
+System configuration review can identify:|Unnecessary services and improper account settings|Only low disk space|Only slow keyboards|Office furniture issues
+SCAP stands for:|Security Content Automation Protocol|System Control and Protection|Secure Computer Access Policy|Security Compliance Audit Process
+Network sniffing monitors:|Network communication and protocol data|Employee attendance|Financial statements|Physical keys
+A limitation of network sniffing is:|Encryption can hide communication contents|It always stops traffic|It cannot observe packets|It works only on paper
+File integrity checkers detect changes by comparing:|Current and stored checksums|Screen brightness|User attendance|CPU temperature
+Identifying active hosts, ports and services is:|Network discovery|Documentation review|File integrity checking|Report writing
+An active discovery technique may send:|ICMP ping packets|Printed forms|Newsletters|Invoices
+Which technique validates whether a vulnerability exists?|Penetration testing|Documentation review only|Policy drafting|Asset labeling
+Which is a target vulnerability validation technique?|Social engineering|Ruleset review|Documentation review|File integrity checking
+The four general IT audit stages are:|Planning, Fieldwork, Reporting, Follow-up|Design, Coding, Testing, Sales|Recruitment, Payroll, Exit, Review|Purchase, Delivery, Repair, Return
+Scope, objectives and approach are established during:|Planning|Fieldwork|Reporting|Follow-up
+Evidence is collected and examined during:|Planning|Fieldwork|Reporting|Follow-up
+Audit findings and recommendations are communicated during:|Planning|Fieldwork|Reporting|Follow-up
+Checking corrective actions occurs during:|Planning|Fieldwork|Reporting|Follow-up
+An audit charter defines:|Audit authority, responsibility and purpose|Only software bugs|Daily sales|Password list
+An audit plan describes:|Objectives, scope, approach, resources and planned work|Lunch schedule|Final opinion only|Passwords
+An audit schedule mainly specifies:|Timing and sequence of audit activities|Mission statement|Server price|Leave policy
+BIA stands for:|Business Impact Analysis|Business Information Application|Backup Internet Access|Basic Internal Audit
+BIA identifies:|Critical functions and impact of disruption|Employee hobbies|Cable colours|Office chairs
+Logical access controls restrict access to:|Systems and data for authorized users|Building temperature|Parking spaces|Office paint
+Which is a logical access control?|User authentication|Door paint|Seating plan|Fire extinguisher
+Least privilege means users get:|Only access needed for their job|Administrator rights by default|Access to every database|No logging
+Patch management includes:|Identifying, testing and applying software updates|Replacing employees|Writing statements|Disabling every update
+Patch management helps:|Remediate known vulnerabilities|Guarantee zero attacks|Remove backups|Replace access control
+Third-party risk assessment examines risks from:|Vendors and external service providers|Only employees|Office supplies|Weather
+Useful audit evidence includes:|System logs and configuration records|Rumours|Personal guesses|Advertisements
+Access rights should be:|Authorized, appropriate and periodically reviewed|Shared by everyone|Never changed|Hidden from auditors
+Which document formally authorizes the audit function?|Audit charter|Topology map|User manual|Invoice
+Audit findings should be supported by:|Sufficient and relevant evidence|Opinion only|Unrelated screenshot|Assumption
+A flowchart is used to:|Represent a process graphically|Encrypt traffic|Store passwords|Replace reports
+A decision in a flowchart is commonly shown by a:|Diamond|Circle|Rectangle|Arrow
+A process or activity is commonly shown by a:|Rectangle|Diamond|Oval|Cloud
+CAATs stands for:|Computer-Assisted Audit Techniques|Centralized Access and Tracking|Computer Application Analysis Tools|Control Audit Approval Tests
+CAATs help auditors:|Examine data and perform audit tests using computers|Replace auditors|Create ads|Design buildings
+A benefit of CAATs is:|Efficient analysis of large data volumes|Guarantee all fraud is found|Remove need for evidence|Prevent every attack
+Audit working papers document:|Procedures, evidence and conclusions|Employee hobbies|Marketing plans|Source code only
+Working papers are important because they:|Support findings and record audit work|Replace standards|Decorate reports|Remove management duties
+Information useful across multiple audit periods belongs in:|Permanent audit file|Current audit file|Temporary browser file|Deleted file
+Current audit test results belong in:|Permanent file|Current audit file|Unrelated archive|Public website
+An organizational structure of continuing relevance belongs in:|Permanent audit file|Current audit file only|Temporary file|Recycle bin
+The Findings Sandwich approach starts with:|Positive observations or good practices|Personal criticism|Unsupported allegation|Forecast
+After identifying a weakness, the auditor should explain:|Risk or impact|Personal preference|Unrelated opportunity|Private employee details
+A constructive recommendation should be:|Practical and related to the issue|Unrelated|Impossible to measure|Opinion only
+References in audit reports:|Link findings to supporting evidence|Hide sources|Replace scope|Remove working papers
+Charts and visuals help:|Summarize data, trends and exceptions|Guarantee correctness|Replace all text|Make evidence unnecessary
+A good chart should have:|Clear title and labels|No units|Invented data|Unexplained values
+Which tool best shows steps in a process?|Flowchart|Pie chart|Photograph|Word cloud
+Audit working papers should contain:|Relevant supporting evidence|Unverified comments|Unrelated confidential data|Plain-text passwords
+Before concluding a finding, an auditor should:|Verify sufficient supporting evidence|Assume it is true|Ignore contrary evidence|Remove references`.split("\n").map(l=>l.split("|"));
+const K="ABAAADABAAAADBAAABAC"+"ABACABCDCABCCAAAAAAC"+"AAABAAAAAAAAAAAAAAAA"+"AABCDAAAAAAAAAAAAAAA"+"AAAAAAAAABAAAAAAAAAA";
+const MN=["I · Auditing & Compliance","II · IT Governance (COBIT)","III · NIST Audit","IV · IT Audit","V · Productivity Tools"];
+const Q=R.map((r,i)=>({q:r[0],o:r.slice(1),a:"ABCD".indexOf(K[i]),m:i/20|0}));
+const $=s=>document.querySelector(s),sh=a=>a.sort(()=>Math.random()-.5);
+let mod=-1,shuf=true,pool,i,sc,st,wr,lock,quick=false;
+const cs=$("#chips");["All 100",...MN].forEach((n,k)=>{const b=document.createElement("button");b.className="chip"+(k?"":" on");b.textContent=n;b.onclick=()=>{mod=k-1;[...cs.children].forEach(x=>x.classList.remove("on"));b.classList.add("on")};cs.append(b)});
+$("#sh").onclick=e=>{shuf=!shuf;e.target.textContent="🔀 Shuffle: "+(shuf?"ON":"OFF");e.target.classList.toggle("on",shuf)};
+$("#ten").onclick=e=>{quick=!quick;e.target.classList.toggle("on",quick)};
+$("#go").onclick=()=>{let l=Q.filter(x=>mod<0||x.m==mod);if(shuf||quick)sh(l);if(quick)l=l.slice(0,20);start(l)};
+const mk=q=>{let o=q.o.map((t,k)=>({t,c:k==q.a}));if(shuf&&!o.some(x=>/^All of/.test(x.t)))sh(o);return{...q,o}};
+function start(l){pool=l.map(mk);i=0;sc=0;st=0;wr=[];["#home","#res"].forEach(s=>$(s).classList.add("hide"));$("#quiz").classList.remove("hide");show()}
+function show(){lock=0;flip();const q=pool[i];$("#cnt").textContent=`Q ${i+1}/${pool.length}`;$("#sc").textContent=`✅ ${sc}`;$("#stk").textContent=`🔥 ${st}`;$("#pb").style.width=i/pool.length*100+"%";$("#mod").textContent="MODULE "+MN[q.m].toUpperCase();$("#q").textContent=q.q;$("#nx").classList.add("hide");
+const bx=$("#opts");bx.innerHTML="";q.o.forEach((o,k)=>{const b=document.createElement("button");b.className="opt";b.textContent="ABCD"[k]+")  "+o.t;b.onclick=()=>pick(k,b);bx.append(b)})}
+function pick(k,b){if(lock)return;lock=1;const q=pool[i],bs=[...$("#opts").children];bs[q.o.findIndex(o=>o.c)].classList.add("ok");
+if(q.o[k].c){sc++;st++;hit(1,b);}else{st=0;hit(0,b);b.classList.add("no");wr.push({q:q.q,c:q.o.find(o=>o.c).t,u:q.o[k].t,raw:Q.find(x=>x.q==q.q)})}
+$("#sc").textContent=`✅ ${sc}`;$("#stk").textContent=`🔥 ${st}`;const n=$("#nx");n.textContent=i+1<pool.length?"NEXT ➜":"SEE RESULT 🏁";n.classList.remove("hide")}
+$("#nx").onclick=()=>{++i<pool.length?show():fin()};
+function fin(){$("#quiz").classList.add("hide");const p=Math.round(sc/pool.length*100),r=$("#res");r.classList.remove("hide");
+const msg=p>=90?"Shabash Satyajit! Topper level 🔥":p>=70?"Bahut accha! Thoda aur revise karo 💪":p>=50?"Theek hai, wrong wale dobara karo 📚":"Koi baat nahi, practice se hoga! Retry karo 🚀";
+const col=p>=70?"#39ff88":p>=50?"#ffd23f":"#ff3860";
+r.innerHTML=`<div class="tag" style="text-align:center">RESULT</div><div class="ring" style="background:conic-gradient(${col} ${p}%,#ffffff18 0);box-shadow:0 0 30px ${col}"><b>${p}%</b></div><p style="text-align:center">${sc} / ${pool.length} correct<br>${msg}</p>
+${wr.length?`<button class="btn" id="rw" style="margin-bottom:10px">🔁 Retry ${wr.length} wrong</button>`:""}<button class="btn" id="ag">🏠 Home</button>${wr.length?'<div class="tag" style="margin-top:16px">REVIEW MISTAKES</div>':""}${wr.map(w=>`<div class="rv">${w.q}<br><s>${w.u}</s><br><em>✔ ${w.c}</em></div>`).join("")}`;
+if(p>=70)setTimeout(()=>{for(let z=0;z<4;z++)burst($(".ring"),30)},400);$("#ag").onclick=()=>{r.classList.add("hide");$("#home").classList.remove("hide")};
+if(wr.length)$("#rw").onclick=()=>start(sh(wr.map(w=>w.raw)));
+try{const b=+localStorage.getItem("b")||0;if(p>b)localStorage.setItem("b",p);$("#best").textContent="Best score: "+Math.max(b,p)+"%"}catch(e){}}
+try{const b=localStorage.getItem("b");if(b)$("#best").textContent="Best score: "+b+"%"}catch(e){}
+const FX=document.createElement("div");FX.style.cssText="position:fixed;inset:0;pointer-events:none;z-index:9;overflow:hidden";document.body.append(FX);
+function burst(el,n=22){const C=["#39ff88","#00f5ff","#ff2bd6","#ffd23f"],r=el.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;for(let k=0;k<n;k++){const s=document.createElement("i"),c=C[k%4];s.style.cssText=`position:absolute;left:${x}px;top:${y}px;width:8px;height:8px;background:${c};box-shadow:0 0 10px ${c};border-radius:${k%2?"50%":"2px"}`;FX.append(s);const a=Math.random()*6.28,d=60+Math.random()*150;s.animate([{transform:"translate(0,0) rotate(0) scale(1)",opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d+70}px) rotate(${Math.random()*720}deg) scale(0)`,opacity:0}],{duration:800+Math.random()*500,easing:"cubic-bezier(.2,.8,.3,1)"}).onfinish=()=>s.remove()}}
+function pop(t,c){const d=document.createElement("div");d.textContent=t;d.style.cssText=`position:absolute;left:50%;top:32%;font:800 2rem system-ui;color:${c};text-shadow:0 0 20px ${c};white-space:nowrap`;FX.append(d);d.animate([{transform:"translate(-50%,0) scale(.3) rotateX(80deg)",opacity:0},{transform:"translate(-50%,-30px) scale(1.2) rotateX(0)",opacity:1,offset:.3},{transform:"translate(-50%,-110px) scale(1)",opacity:0}],{duration:1200}).onfinish=()=>d.remove()}
+function hit(ok,b){if(ok){burst(b);if([3,5,7,10,15,20,30].includes(st))pop("🔥 COMBO x"+st,"#ffd23f")}else{$(".w").animate([{transform:"translateX(0)"},{transform:"translateX(-12px) rotate(-1deg)"},{transform:"translateX(12px) rotate(1deg)"},{transform:"translateX(0)"}],{duration:350});document.body.animate([{boxShadow:"inset 0 0 120px #ff3860"},{boxShadow:"inset 0 0 0 #0000"}],{duration:600})}}
+function flip(){const c=$("#quiz");c.style.animation="none";c.offsetWidth;c.style.animation="flip .55s"}
+document.addEventListener("pointermove",e=>document.querySelectorAll(".card:not(.hide)").forEach(c=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=Math.abs(x)<.7&&Math.abs(y)<.7?`perspective(900px) rotateY(${x*5}deg) rotateX(${-y*5}deg)`:""}));
+document.addEventListener("pointerup",()=>document.querySelectorAll(".card").forEach(c=>c.style.transform=""));
+const cb=$("#cubes");for(let k=0;k<7;k++){const c=document.createElement("div");c.className="cube";c.style.cssText=`left:${4+k*14}%;top:${8+(k*37)%75}%;scale:${.6+k%3*.5};animation-duration:${10+k*2}s,${5+k}s;filter:hue-rotate(${k*50}deg)`;c.innerHTML="<i></i>".repeat(6);cb.append(c)}
+$("#go").addEventListener("click",()=>burst($("#go"),26));
+</script></body></html>
