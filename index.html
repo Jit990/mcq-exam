@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>MCQ Exam · BNC70122</title><style>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>MCQ Exam</title><style>
 :root{color-scheme:dark;--c:#00f5ff;--m:#ff2bd6;--g:#39ff88;--r:#ff3860;--bg:#070714;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(135deg,#070714,#14072b,#04202b);background-size:300% 300%;animation:bg 14s ease infinite;color:#e8f0ff;font-family:system-ui,sans-serif}
 @keyframes bg{50%{background-position:100% 50%}}
@@ -47,15 +47,15 @@ h1{animation:bg 5s linear infinite,sway 5s ease-in-out infinite}@keyframes sway{
 .btn{box-shadow:0 6px 0 #0a4a66,0 0 22px #00f5ff88}.btn:active{animation:none;transform:translateY(5px);box-shadow:0 1px 0 #0a4a66}
 .ring{animation:ringin 1.2s cubic-bezier(.2,.9,.3,1.2)}@keyframes ringin{from{transform:rotateY(720deg) scale(0)}}
 </style></head><body><div class="w">
-<div id="cubes"></div><h1>⚡ MCQ EXAM ⚡</h1><div class="sub">Security Audit & Compliance · BNC70122 · 100 MCQs</div>
-<div id="home" class="card"><div class="tag">CHOOSE MODULE</div><div class="chips" id="chips" style="margin:10px 0 14px"></div>
+<div id="cubes"></div><h1>⚡ MCQ EXAM ⚡</h1><div class="sub" id="subt"></div>
+<div id="home" class="card"><div class="tag">CHOOSE SUBJECT</div><div class="chips" id="subs" style="margin:10px 0 14px"></div><div class="tag">CHOOSE MODULE</div><div class="chips" id="chips" style="margin:10px 0 14px"></div>
 <div class="chips" style="margin-bottom:14px"><button class="chip on" id="sh">🔀 Shuffle: ON</button><button class="chip" id="ten">🎯 Quick 20</button></div>
 <button class="btn" id="go">▶ START</button><p class="sub" id="best" style="margin:12px 0 0"></p></div>
 <div id="quiz" class="card hide"><div class="row"><span id="cnt"></span><span id="sc"></span><span id="stk"></span></div><div class="bar"><i id="pb"></i></div>
 <div class="tag" id="mod"></div><div class="q" id="q"></div><div id="opts"></div><button class="btn hide" id="nx" style="margin-top:8px">NEXT ➜</button></div>
 <div id="res" class="card hide"></div></div>
 <script>
-const R=`Father of modern internal auditing?|Lawrence Sawyer|Stuart Tyrnauer|John Hughes|Pioosh Kundu
+const SUB=[{n:"Security Audit & Compliance",c:"BNC70122",cuts:[20,40,60,80],mods:["I · Auditing & Compliance","II · IT Governance (COBIT)","III · NIST Audit","IV · IT Audit","V · Productivity Tools"],R:`Father of modern internal auditing?|Lawrence Sawyer|Stuart Tyrnauer|John Hughes|Pioosh Kundu
 Which body develops standards for the internal audit profession?|ISACA|IIA|NIST|IEEE
 CBOK stands for:|Common Body of Knowledge|Central Board of Knowledge|Common Business Operations Kit|Certified Body of Knowledge
 Which is a function of an auditor?|Detect fraud|Design products|Sell shares|Set salaries
@@ -154,13 +154,299 @@ Charts and visuals help:|Summarize data, trends and exceptions|Guarantee correct
 A good chart should have:|Clear title and labels|No units|Invented data|Unexplained values
 Which tool best shows steps in a process?|Flowchart|Pie chart|Photograph|Word cloud
 Audit working papers should contain:|Relevant supporting evidence|Unverified comments|Unrelated confidential data|Plain-text passwords
-Before concluding a finding, an auditor should:|Verify sufficient supporting evidence|Assume it is true|Ignore contrary evidence|Remove references`.split("\n").map(l=>l.split("|"));
-const K="ABAAADABAAAADBAAABAC"+"ABACABCDCABCCAAAAAAC"+"AAABAAAAAAAAAAAAAAAA"+"AABCDAAAAAAAAAAAAAAA"+"AAAAAAAAABAAAAAAAAAA";
-const MN=["I · Auditing & Compliance","II · IT Governance (COBIT)","III · NIST Audit","IV · IT Audit","V · Productivity Tools"];
-const Q=R.map((r,i)=>({q:r[0],o:r.slice(1),a:"ABCD".indexOf(K[i]),m:i/20|0}));
+Before concluding a finding, an auditor should:|Verify sufficient supporting evidence|Assume it is true|Ignore contrary evidence|Remove references`,K:"ABAAADABAAAADBAAABAC"+"ABACABCDCABCCAAAAAAC"+"AAABAAAAAAAAAAAAAAAA"+"AABCDAAAAAAAAAAAAAAA"+"AAAAAAAAABAAAAAAAAAA"},
+{n:"Cloud Security",c:"BNC70123",cuts:[30,60,90,120],mods:["I · Cloud Concepts & Architecture","II · Securing Platforms, Infra & Data","III · Cloud Application Security","IV · Incident Response & Recovery","V · Access Control & Legal Compliance"],R:`What is Cloud Computing?|A physical server system|A networking protocol|A model for delivering computing resources over the Internet|A database management system
+According to NIST, cloud computing provides:|Offline computing services|On-demand network access to shared computing resources|Dedicated hardware ownership|Local software installation
+Which of the following is NOT a cloud resource?|Servers|Storage|Networking|Keyboard
+Which organization defined the widely accepted definition of cloud computing?|IEEE|ISO|NIST|ITU
+One major benefit of cloud computing is:|Increased hardware maintenance|Reduced scalability|Pay-as-you-use model|Fixed resource allocation
+Traditional IT infrastructure often suffers from:|Over-utilization only|Under-utilization of resources|Unlimited scalability|No operational costs
+The three primary cloud service models form the:|TCP/IP Framework|OSI Framework|SPI Framework|CIA Framework
+What does IaaS stand for?|Internet as a Service|Infrastructure as a Service|Integration as a Service|Information as a Service
+In IaaS, who manages the physical infrastructure?|Customer|End User|Cloud Provider|Developer
+Which of the following is an example of IaaS?|Gmail|Zoom|Amazon EC2|Salesforce
+In IaaS, customers are responsible for:|Physical servers|Data center security|Operating systems and applications|Networking hardware
+What does PaaS stand for?|Platform as a Service|Program as a Service|Process as a Service|Product as a Service
+Which cloud service model is mainly used for application development?|IaaS|SaaS|PaaS|DaaS
+Which of the following is a PaaS example?|Google App Engine|Dropbox|Gmail|AWS EC2
+A major disadvantage of PaaS is:|High hardware cost|Vendor lock-in|No scalability|No development support
+What does SaaS stand for?|Security as a Service|Software as a Service|Storage as a Service|Server as a Service
+Which cloud service model provides fully functional software over the Internet?|IaaS|PaaS|SaaS|NaaS
+Which of the following is an example of SaaS?|Google Compute Engine|Azure Virtual Machine|Gmail|Hyper-V
+In SaaS, software updates are managed by:|Customer|User|Cloud Provider|Developer
+Which cloud deployment model is available to the general public?|Private Cloud|Hybrid Cloud|Community Cloud|Public Cloud
+Who has the highest security responsibility in IaaS?|Cloud Provider|Customer|Hypervisor|ISP
+Which service model gives customers the least infrastructure management responsibility?|IaaS|PaaS|SaaS|Hybrid Cloud
+What remains the customer's responsibility across all cloud service models?|Physical security|Data protection and access control|Hypervisor management|Data center operations
+What is "Cloud Bursting"?|Cloud failure|Cloud backup process|Using public cloud resources during peak demand|Data encryption technique
+Virtualization allows:|One OS per server only|Multiple virtual machines on a single physical machine|Physical server removal|Unlimited storage
+What is the primary role of a Hypervisor?|Manage databases|Manage network cables|Create and manage virtual machines|Encrypt cloud data
+VMware ESXi is an example of:|Type-2 Hypervisor|SaaS|Type-1 Hypervisor|PaaS
+Oracle VirtualBox is an example of:|Type-1 Hypervisor|Type-2 Hypervisor|Public Cloud|SaaS
+In the Shared Responsibility Model, "Security of the Cloud" is the responsibility of:|Customer|Developer|Cloud Provider|End User
+Which deployment model offers the highest level of control and customization?|Public Cloud|Hybrid Cloud|Private Cloud|Community Cloud
+What is the primary purpose of Identity and Access Management (IAM)?|Data backup|User authentication and authorization|Network routing|Software installation
+Which principle ensures users receive only the minimum permissions required to perform their tasks?|Open Access Principle|Least Privilege Principle|Resource Pooling Principle|Shared Responsibility Principle
+Which IAM component determines what actions an authenticated user can perform?|Authentication|Encryption|Authorization|Monitoring
+Which security mechanism acts as a virtual firewall at the instance level in cloud environments?|Hypervisor|Security Group|VPN|Load Balancer
+Which of the following is used to filter incoming and outgoing network traffic?|IAM Policy|Firewall|Database|Container
+What is the first step in the Vulnerability Management Lifecycle?|Remediation|Verification|Asset Identification|Reporting
+Which tool is primarily used to identify known vulnerabilities in systems?|Vulnerability Scanner|Firewall|Load Balancer|Hypervisor
+What is the purpose of Risk Assessment in vulnerability management?|Install patches|Evaluate the impact of vulnerabilities|Create user accounts|Encrypt files
+Which stage follows vulnerability prioritization?|Reporting|Remediation|Asset Identification|Monitoring
+What is the primary objective of Patch Management?|Data compression|Vulnerability remediation through software updates|User authentication|Network segmentation
+Which step comes immediately after identifying a patch?|Approve|Verify|Test|Deploy
+Why are patches tested before deployment?|To increase storage capacity|To verify compatibility and functionality|To encrypt data|To reduce bandwidth
+Which type of log records successful and failed login attempts?|Network Log|System Log|Authentication Log|Audit Log
+Which log type records administrative actions and policy changes?|Application Log|Audit Log|Network Log|System Log
+AWS CloudTrail primarily generates which type of log?|Application Log|Audit Log|System Log|Network Log
+What is Data Encryption at Rest?|Encrypting data while stored in databases or disks|Encrypting data while traveling across a network|Compressing stored files|Backing up cloud data
+What protocol is commonly used to protect data in transit?|FTP|SNMP|TLS/SSL|Telnet
+Which encryption standard is widely used for cloud storage protection?|MD5|AES-256|SHA-1|DES
+What is the primary purpose of Data Access Control?|Increase storage capacity|Regulate who can access data|Monitor CPU usage|Compress files
+Which access control model grants permissions based on organizational roles?|DAC|MAC|RBAC|ABAC
+Which access control model allows resource owners to decide access permissions?|DAC|RBAC|MAC|ABAC
+What does ABAC stand for?|Access Based Authorization Control|Attribute-Based Access Control|Administrative-Based Access Control|Automated Business Access Control
+What is Data Residency?|Ownership of cloud infrastructure|Physical location where data is stored|Data encryption technique|Backup strategy
+Data Sovereignty refers to:|Data compression standards|Legal regulations governing stored data|Storage capacity management|Data replication process
+Why is Data Sovereignty important?|To increase bandwidth|To comply with local laws and regulations|To reduce power consumption|To improve CPU performance
+What does DLP stand for?|Data Location Policy|Data Loss Prevention|Dynamic Logging Process|Distributed Load Processing
+Which of the following is a function of a DLP solution?|Encrypt sensitive data|Detect and prevent unauthorized data disclosure|Monitor vulnerabilities|Manage virtual machines
+Which action can a DLP system perform when a policy violation is detected?|Allow only|Block, Encrypt, or Alert|Delete operating system|Restart database server
+Which of the following is an example of sensitive data protected by DLP?|Public website content|Operating system logs|Personally Identifiable Information (PII)|Open-source software
+Which security control provides visibility into cloud activities and helps detect suspicious behavior?|Logging and Monitoring|Virtualization|Resource Pooling|Hypervisor Management
+What is the primary objective of Cloud Application Security?|Increase storage capacity|Protect cloud applications from cyber threats and unauthorized access|Improve internet speed|Manage virtual machines only
+Which component acts as the first line of defense for web applications in cloud environments?|Database Server|Web Application Firewall (WAF)|Hypervisor|Virtual Machine
+What is the primary purpose of an API Gateway?|Store application data|Manage and secure API requests|Create virtual machines|Encrypt hard disks
+API stands for:|Automated Program Integration|Application Programming Interface|Advanced Process Integration|Application Protection Interface
+Which API security threat occurs when an attacker gains access beyond permitted privileges?|SQL Injection|Broken Authentication|Broken Authorization|Cross-Site Scripting
+Which of the following is an example of an injection attack?|Brute Force Attack|SQL Injection|Phishing|Spoofing
+Which protocol is commonly used to secure API communication?|FTP|Telnet|HTTPS with TLS|SMTP
+Which API security mechanism limits the number of client requests?|Encryption|Rate Limiting|Virtualization|Tokenization
+What is the main objective of Secure Coding?|Reduce software size|Develop software resistant to cyber attacks|Improve graphics performance|Increase CPU speed
+Which secure coding practice helps prevent SQL Injection attacks?|Patch Management|Input Validation|Load Balancing|Data Compression
+Which secure coding practice prevents malicious scripts from executing in browsers?|Output Encoding|Resource Pooling|Caching|Virtualization
+Which principle states that applications should operate with minimum permissions?|Shared Responsibility Principle|Least Privilege Principle|Resource Pooling Principle|Scalability Principle
+Which document provides widely accepted secure coding recommendations?|IEEE Standards|OWASP Guidelines|ISO 9001|ITIL Framework
+Which technology packages applications along with their dependencies?|Hypervisor|Container|Virtual Machine|Firewall
+Which of the following is a popular container orchestration platform?|Docker Compose|Kubernetes|VMware ESXi|Hyper-V
+Which security risk occurs when an attacker escapes from a container to the host operating system?|Image Poisoning|Container Escape|Data Replication|Network Segmentation
+Which container security practice helps identify vulnerabilities before deployment?|Image Scanning|Load Testing|Disk Partitioning|Caching
+Which type of container image is recommended for better security?|Large Images|Minimal Base Images|Backup Images|Archived Images
+Serverless computing allows developers to:|Manage physical servers manually|Run code without managing servers|Disable virtualization|Replace databases
+Which of the following is a serverless computing service?|Amazon EC2|AWS Lambda|VMware Workstation|Docker Engine
+Which serverless security risk is caused by excessive permissions assigned to functions?|Event Injection|Least Privilege Violation|Secure Secrets Management|Encryption Failure
+Which serverless security best practice protects sensitive credentials?|Hardcoding Passwords|Secure Secrets Storage|Public Storage Buckets|Anonymous Access
+What is the primary purpose of Security Testing?|Increase application performance|Identify vulnerabilities before deployment|Reduce internet bandwidth|Improve graphics quality
+Which security testing technique analyzes source code without executing it?|DAST|Penetration Testing|SAST|IAST
+Which testing technique evaluates a running application from an external perspective?|SAST|DAST|IAST|Code Review
+Which testing technique combines static and dynamic analysis by monitoring applications during execution?|SAST|DAST|IAST|Fuzz Testing
+Penetration Testing is primarily used to:|Simulate real-world cyber attacks|Create APIs|Develop software|Encrypt cloud storage
+Vulnerability Assessment is mainly performed to:|Increase processing speed|Identify and prioritize security weaknesses|Compress application files|Create virtual machines
+Which phase comes immediately after "Code Development" in the Cloud Application Security Testing Lifecycle discussed in the class notes?|Deployment|SAST (Static Application Security Testing)|Monitoring|Penetration Testing
+Which security testing technique is performed after DAST in the Cloud Application Security Testing Lifecycle presented in the class notes?|Patch Management|IAST (Interactive Application Security Testing)|API Security|Container Security
+What is the primary objective of Cloud Incident Response?|Increase cloud storage capacity|Detect, respond to, and recover from security incidents|Improve internet bandwidth|Create virtual machines
+Which of the following best defines a cloud security incident?|Any software installation|An event that compromises the confidentiality, integrity, or availability of cloud resources|A successful backup operation|Creation of a virtual machine
+Which security objective is NOT part of the CIA Triad?|Confidentiality|Integrity|Availability|Scalability
+Which category of incident attempts to make cloud services unavailable to legitimate users?|Unauthorized Access|Malicious Code|Denial of Service (DoS)|Inappropriate Usage
+Which of the following is an example of a cloud security incident?|Installing licensed software|Unauthorized login to a cloud management console|Updating antivirus software|Creating a storage bucket
+Which type of incident involves malware, ransomware, viruses, or worms?|Unauthorized Access|Malicious Code|Data Leakage|Insider Threat
+Unauthorized access occurs when:|Users change passwords|Attackers gain access without proper authentication or authorization|Software is updated|Logs are archived
+Which incident category involves authorized users violating organizational security policies?|Malicious Code|Denial of Service|Inappropriate Usage|Multiple Component Incident
+What is the primary purpose of an Incident Response Plan (IRP)?|Develop cloud applications|Define procedures and responsibilities for handling security incidents|Create virtual machines|Install software updates
+Which of the following is NOT a component of an Incident Response Plan?|Security Policies|Roles and Responsibilities|Communication Plan|Application Development Lifecycle
+CSIRT stands for:|Cloud Security Incident Recovery Team|Computer Security Incident Response Team|Cyber System Investigation and Recovery Team|Cloud Service Incident Response Technology
+Which member of CSIRT is responsible for preserving digital evidence?|Network Engineer|Cloud Administrator|Forensic Investigator|Human Resource Manager
+Which standard defines the Incident Response Life Cycle used in the class notes?|ISO 9001|NIST SP 800-61|PCI DSS|ITIL
+Which phase is the first stage of the NIST Incident Response Life Cycle?|Detection and Analysis|Recovery|Preparation|Containment
+Which activity belongs to the Preparation phase?|Removing malware|Deploying IDS/IPS|Restoring backups|Conducting forensic analysis
+During which phase is a security event confirmed as a security incident?|Preparation|Detection and Analysis|Recovery|Post-Incident Activity
+Which of the following is a common source of incident detection?|Printer Logs|Intrusion Detection System (IDS)|Power Supply|Compiler
+What is the main objective of the Containment phase?|Restore business operations|Prevent the incident from spreading|Replace hardware|Install applications
+Which action is commonly performed during Containment?|Restore backups|Isolate compromised virtual machines|Conduct employee training|Archive logs
+Which phase focuses on removing the root cause of the incident?|Preparation|Detection|Eradication|Recovery
+Which of the following is an Eradication activity?|Restoring cloud services|Removing malware|Creating incident reports|Conducting awareness training
+What is the primary objective of the Recovery phase?|Remove malicious code|Restore affected systems to normal operation|Create security policies|Collect evidence
+Which activity is performed during Recovery?|Disable compromised accounts|Restore backups|Collect forensic evidence|Update firewall rules
+Which phase includes conducting a "Lessons Learned" meeting?|Detection|Preparation|Recovery|Post-Incident Activity
+What is the purpose of Incident Documentation?|Increase storage space|Preserve evidence and improve future incident handling|Improve internet speed|Create virtual machines
+Which incident priority requires the fastest response?|Low|Medium|High|Critical
+Which of the following is an example of a Critical incident?|Minor configuration error|Suspicious login attempt|Data breach or ransomware attack|Password expiration
+Which document records details such as Incident ID, severity, affected systems, and recovery status?|Backup Report|Incident Documentation|Patch Report|Inventory List
+Which phase immediately follows Eradication in the Incident Response Life Cycle?|Detection|Preparation|Recovery|Analysis
+Which phase of the Incident Response Life Cycle continuously improves organizational security by updating procedures and policies?|Containment|Detection and Analysis|Post-Incident Activity|Eradication
+What is the primary objective of Cloud Access Control?|Increase cloud storage capacity|Ensure only authorized users can access cloud resources|Improve internet speed|Reduce virtualization costs
+Which of the following is responsible for managing digital identities and controlling access to cloud resources?|Firewall|Identity and Access Management (IAM)|Hypervisor|Antivirus
+Which IAM function verifies the identity of a user?|Authorization|Auditing|Authentication|Identity Provisioning
+Which IAM function determines what resources a user is allowed to access?|Authentication|Authorization|Monitoring|Encryption
+Which of the following is NOT a core component of Identity and Access Management (IAM)?|Identity Management|Authentication|Authorization|Load Balancing
+Authentication answers which of the following questions?|What can you access?|Who are you?|Where are you located?|Which operating system do you use?
+Authorization answers which of the following questions?|Who are you?|What are you allowed to do?|What is your password?|Which cloud provider are you using?
+Multi-Factor Authentication (MFA) requires:|Only a username|Only a password|Two or more independent authentication factors|Multiple user accounts
+Which of the following is an example of "Something You Know" in MFA?|Fingerprint|OTP Token|Password|Smart Card
+Which authentication factor represents "Something You Are"?|Password|PIN|Fingerprint|OTP
+Which technology allows a user to authenticate once and access multiple cloud applications?|VPN|Single Sign-On (SSO)|RAID|IDS
+Which protocol is commonly used for Single Sign-On (SSO)?|SMTP|FTP|SAML|SNMP
+Which of the following is an Identity Provider (IdP)?|Okta|Apache|Docker|VMware ESXi
+Federated Identity Management enables:|Multiple operating systems on one server|Secure authentication across multiple organizations using a trusted Identity Provider|Faster internet connectivity|Data compression
+Which Access Control Model allows the resource owner to determine access permissions?|RBAC|ABAC|DAC|MAC
+Which Access Control Model is commonly used in military organizations?|DAC|RBAC|MAC|ABAC
+Which Access Control Model assigns permissions based on organizational roles?|DAC|RBAC|MAC|ABAC
+Which Access Control Model grants access based on user attributes such as department, location, or time?|DAC|RBAC|MAC|ABAC
+Which security principle states that users should receive only the minimum permissions required to perform their job?|Defense in Depth|Shared Responsibility|Principle of Least Privilege|Zero Trust
+One major benefit of the Principle of Least Privilege is:|Increased storage capacity|Reduced attack surface|Faster cloud deployment|Improved internet speed
+Which regulation protects the personal data of European Union (EU) citizens?|HIPAA|PCI DSS|GDPR|ISO 9001
+Which compliance standard primarily protects healthcare information?|PCI DSS|GDPR|HIPAA|ISO 14001
+PCI DSS is mainly designed to protect:|Medical records|Payment card information|Government documents|Email communication
+ISO/IEC 27001 specifies requirements for:|Software Development|Information Security Management System (ISMS)|Database Management|Cloud Storage
+Which of the following is NOT one of the five core functions of the NIST Cybersecurity Framework?|Identify|Protect|Develop|Recover
+Data Residency refers to:|Data encryption methods|Physical location where data is stored|User authentication|Network bandwidth
+Data Sovereignty means:|Data is compressed before storage|Data is governed by the laws of the country where it is stored|Data is always stored in multiple|Data cannot be encrypted regions
+A Service Level Agreement (SLA) defines:|Source code standards|Guaranteed service quality and responsibilities between cloud provider and customer|Software license costs|Cloud storage capacity
+In the Shared Responsibility Model, which responsibility typically belongs to the cloud customer?|Physical data center security|Hardware maintenance|Identity management and access control|Power supply management
+Which activity helps verify whether cloud security controls comply with regulatory requirements?|Data Compression|Compliance Auditing|Virtualization|Load Balancing`,K:"CBDCCBCBCCCACABBCCCDBCBCBCCBCCBBCBBCABBBCBCBBACBBCABBBBBBBCABBBBCBCBBBABBBBBABBBBBBCBCABBBBBDCBBBCBDBCBCBBBBBCBBBDBDCBCCBBCBDBBCCCBCABCCBDCBCCBBCBBBCB"},
+{n:"Digital Forensics",c:"BNCSC401",cuts:[30,50,80,95],mods:["I · Digital Forensics & Legal Aspects","II · Cyber Crime Scene Analysis","III · Image Capturing & Authenticating","IV · Computer Forensics","V · Network & Mobile Forensics"],R:`What is the primary goal of criminalistics?|Crime prevention|Criminal profiling|Solving crimes through scientific analysis|Legal representation
+Which of the following is NOT a branch of criminalistics?|Forensic toxicology|Forensic anthropology|Forensic linguistics|Forensic psychology
+Which type of evidence involves the examination of blood, hair, and bodily fluids?|Trace evidence|Biological evidence|Physical evidence|Digital evidence
+What term refers to unauthorized access to computer systems with malicious intent?|Hacking|Phishing|Spoofing|Cyberbullying
+What is ransomware?|Malicious software that steals personal information|Malware that encrypts files and demands payment for their release|A type of computer virus|Software used for ethical hacking
+Which of the following is an example of a social engineering attack?|DDoS attack|SQL injection|Spear phishing|Cross-site scripting (XSS)
+What is the primary goal of cyber forensics?|Preventing cyber attacks|Recovering and analyzing digital evidence|Developing secure computer networks|Training individuals in ethical hacking
+Which of the following is a step in the cyber forensics process?|Preparing the crime scene|Conducting background interviews|Collecting and preserving evidence|All of the above
+What is the purpose of hashing in digital forensics?|Data encryption|Data compression|Data integrity verification|Data authentication
+The Information Technology (IT) Act of 2000 in India primarily deals with:|Cybersecurity|Digital forensics|Intellectual property rights|Cybercrimes and e-commerce
+Which amendment in the IT Act 2000 expanded the definition of cybercafés and their responsibilities?|Amendment of 2006|Amendment of 2008|Amendment of 2010|Amendment of 2012
+According to the IT Act 2000, what does "unauthorized access" refer to?|Accessing personal emails|Accessing computer systems without permission|Accessing social media profiles|Accessing public domain information
+What is the punishment for hacking under the IT Act 2000?|Imprisonment up to 3 years and/or a fine|Imprisonment up to 5 years and/or a fine|Imprisonment up to 7 years and/or a fine|Imprisonment up to 10 years and/or a fine
+The IT Amendment Act of 2008 introduced a new offense related to:|Cyberstalking|Cyber terrorism|Cyber espionage|Cyber defamation
+What is the term used in the IT Act 2000 for the person responsible for maintaining the electronic record?|Record Keeper|Data Custodian|System Administrator|Certifying Authority
+According to the IT Amendment Act 2008, what is the maximum punishment for sending offensive messages through communication services?|Imprisonment up to 3 years and/or a fine|Imprisonment up to 5 years and/or a fine|Imprisonment up to 7 years and/or a fine|Imprisonment up to 10 years and/or a fine
+What is the legal term for the process of validating and ensuring the integrity of digital evidence in court?|Digital authentication|Chain of custody|Legal preservation|Digital admissibility
+In the context of digital forensics, what does the term "chain of custody" refer to?|A sequence of digital evidence|A legal document describing the evidence|The chronological documentation of evidence handling|The physical security of digital devices
+Which section of the IT Act 2000 deals with the punishment for publishing or transmitting obscene material?|Section 66A|Section 67|Section 69|Section 70
+According to the IT Amendment Act 2008, what is the punishment for identity theft?|Imprisonment up to 3 years and/or a fine|Imprisonment up to 5 years and/or a fine|Imprisonment up to 7 years and/or a fine|Imprisonment up to 10 years and/or a fine
+The IT Amendment Act 2008 introduced the concept of "digital signature certificate" under which section?|Section 14|Section 15|Section 16|Section 17
+What is the primary purpose of digital signature certificates under the IT Act 2000?|Ensuring data confidentiality|Ensuring data availability|Ensuring data integrity|Ensuring data authenticity
+In the context of the IT Act 2000, what does the term "intermediary" refer to?|A software developer|An internet service provider|A computer hardware manufacturer|A government agency
+Which section of the IT Act 2000 deals with the punishment for breach of confidentiality and privacy?|Section 66|Section 67|Section 72|Section 74
+The IT Amendment Act 2008 inserted a new section dealing with:|Cyber defamation|Cyber terrorism|Cyberstalking|Cyber espionage
+According to the IT Act 2000, which section deals with the power to investigate offenses?|Section 65|Section 66|Section 67|Section 68
+What does the term "adjudicating officer" mean in the context of the IT Act 2000?|A legal expert|An officer appointed to resolve disputes and impose penalties|A forensic analyst|A law enforcement officer
+Which section of the IT Act 2000 deals with the punishment for tampering with source code?|Section 65|Section 66|Section 67A|Section 69
+What is the term used for the process of converting plaintext into an unreadable format to secure information during transmission?|Decryption|Hashing|Encryption|Compression
+Under the IT Amendment Act 2008, what is the punishment for attempting to commit an offense?|Half of the punishment for the actual offense|Same punishment as the actual offense|Double the punishment for the actual offense|No punishment for attempting
+What is the primary goal of incident response in digital forensics?|Data encryption|System recovery|Evidence destruction|Network expansion
+Which phase of incident response involves collecting and analyzing data to determine the scope and impact of the incident?|Preparation|Identification|Containment|Eradication
+What is the purpose of a digital forensic readiness plan?|Preventing incidents|Detecting incidents|Responding to incidents|All of the above
+Which of the following is NOT a primary objective during the containment phase of incident response?|Limiting damage|Restoring services|Identifying the attacker|Preventing further compromise
+What is the first step in cybercrime scene analysis?|Evidence collection|Securing the scene|Contacting law enforcement|Analysis of electronic devices
+Which of the following is a critical aspect of preserving the cybercrime scene integrity?|Sharing information with the public|Allowing unauthorized personnel access|Documenting actions taken|Ignoring potential witnesses
+What is the purpose of a chain of custody in cybercrime investigations?|Tracking the movement of evidence|Identifying suspects|Establishing motive|Documenting crime scene details
+During cybercrime scene analysis, what does the term "volatile data" refer to?|Data that changes frequently|Encrypted data|Archived data|Data stored in cloud servers
+What legal instrument is often required for law enforcement to conduct a search and seizure in digital investigations?|Cybersecurity policy|Search warrant|Subpoena|Arrest warrant
+Which court order is used to compel a person to testify or produce evidence in a cybercrime investigation?|Search warrant|Subpoena|Arrest warrant|Bench warrant
+What is a National Security Letter (NSL) commonly used for in the context of cybercrime investigations?|Gaining access to classified information|Requesting financial records|Compelling disclosure of information without a warrant|Conducting surveillance on suspects
+In cybercrime investigations, what does a preservation order typically instruct the parties involved to do?|Destroy evidence|Maintain and protect evidence|Share evidence with the public|Submit evidence to the court
+What is the term for data that is stored on a computer or electronic device and can be used as evidence in court?|Analog data|Electronic evidence|Physical evidence|Hearsay evidence
+In digital forensics, what is metadata?|Data that is encrypted|Data about data|Unrecoverable data|Compressed data
+Which of the following is an example of volatile electronic evidence?|Hard drive|RAM|External storage device|Optical disc
+What is steganography used for in the context of electronic evidence?|Encryption|Data hiding|Data recovery|File compression
+What is the role of a hash value in digital forensics?|Encryption key|Digital signature|Integrity verification|File compression
+Which of the following is an example of non-repudiation in electronic evidence?|Encrypted file|Timestamped document|Password-protected folder|Biometric authentication log
+In digital forensics, what is the purpose of a write blocker?|Preventing unauthorized access|Reading data from a storage device|Protecting evidence from being altered|Generating hash values
+When conducting electronic evidence analysis, what is the significance of the term "file slack"?|Unused space on a storage device|Hidden files|Encrypted files|Compressed files
+What is steganography?|Encryption technique|Hidden data extraction method|Compression algorithm|File system format
+In digital forensics, what is the purpose of extracting hidden data?|To recover deleted files|To uncover concealed information|To analyze network traffic|To decrypt encrypted files
+Which of the following is an example of covert communication?|Clear text messages|Encrypted emails|Steganographic images|Publicly shared documents
+What is the primary goal of network traffic analysis?|To hide network activities|To optimize network performance|To monitor and detect suspicious activities|To encrypt all network traffic
+Which protocol is commonly used for secure communication over a network?|FTP|HTTP|HTTPS|Telnet
+What is a packet sniffer used for in network traffic analysis?|To create a firewall|To analyze and capture network packets|To establish secure connections|To encrypt data
+In the data storage hierarchy, which is the fastest storage medium?|Hard disk drive|Solid-state drive|Magnetic tape|Optical disc
+What is the purpose of cache memory in the data storage hierarchy?|Long-term data storage|Temporary data storage for quick access|Backup storage|Offline data storage
+Which storage medium is most suitable for archival purposes and long-term data retention?|Hard disk drive|Magnetic tape|Optical disc|USB flash drive
+What is the role of the actuator arm in a hard disk drive?|Reading and writing data on the platters|Rotating the platters|Controlling the power supply|Cooling the hard disk
+How is data stored on the platters of a hard disk?|In binary code|In alphabetical order|In hexadecimal format|Using compression algorithms
+What is the purpose of the spindle in a hard disk drive?|Reading data|Writing data|Rotating the platters|Storing data
+Which file system is commonly used in modern Windows operating systems?|NTFS|FAT32|HFS+|Ext4
+What is a key advantage of NTFS over FAT32?|Compatibility with various operating systems|Support for large file sizes and volumes|Faster file access speed|Lower disk space requirements
+Which file system is more suitable for removable storage devices like USB flash drives?|NTFS|FAT32|exFAT|Ext3
+How can deleted files be potentially recovered in digital forensics?|By rewriting the data on the disk|By restoring from a backup|By using file recovery tools|By formatting the disk
+What happens when a file is deleted from a storage device?|The data is immediately erased|The file system marks the space as available|The file is moved to a hidden folder|The file is encrypted
+Which file attribute may be associated with a deleted file that can aid in its recovery?|Read-only|Hidden|Archive|Recycle Bin
+What is a brute-force attack in the context of password cracking?|A method of social engineering|Attempting all possible password combinations|Extracting passwords from a database|Using rainbow tables
+Which type of password is generally more secure?|Short and simple|Long and complex|Easily memorable|Common words
+What is the purpose of salting passwords in a database?|Adding flavor to passwords|Increasing password strength|Encrypting passwords|Preventing password cracking
+What is the main function of the Master File Table (MFT) in NTFS?|File compression|File allocation|File indexing and metadata storage|File encryption
+Which forensic technique is used to validate the integrity of digital evidence?|Hashing|Encryption|Compression|Steganography
+In the context of network traffic analysis, what is a honeypot?|A trap set to detect and deflect hacking attempts|A secure file storage location|A type of encryption algorithm|A backup server
+What is the primary purpose of a rainbow table in password cracking?|To store encrypted passwords|To generate hash values|To map hash values to plaintext passwords|To analyze network traffic
+Which part of a computer system is responsible for managing hardware resources and providing services for computer programs?|Central Processing Unit (CPU)|Operating System|Random Access Memory (RAM)|Hard Disk Drive (HDD)
+What is the purpose of a firewall in network security?|To encrypt data transmissions|To monitor network traffic|To prevent unauthorized access|To store backup data
+Which of the following is a common method of securing wireless networks?|Port forwarding|MAC address filtering|IP address masking|DNS resolution
+What does RAID stand for in the context of data storage?|Random Access Integrated Disk|Redundant Array of Independent Disks|Remote Access and Intranet Data|Rapid Application and Information Deployment
+What is the primary purpose of an Intrusion Detection System (IDS)?|To detect and prevent malware|To monitor and alert on suspicious activities|To encrypt communication channels|To recover deleted files
+What is the primary goal of computer forensics investigation?|System optimization|Data destruction|Evidence preservation and analysis|Software development
+In computer forensics, what does the term "volatile data" refer to?|Data that is easily deleted|Data that is difficult to recover|Data that changes frequently|Encrypted data
+Which of the following is NOT a potential source of digital evidence in a computer forensics investigation?|Hard drives|Printers|CD-ROMs|Radio waves
+What is steganography in the context of computer forensics?|Encrypting files with a password|Hiding data within other data|Deleting all traces of digital activity|Analyzing network traffic
+Which of the following is a popular open-source computer forensics tool used for disk imaging?|Norton Ghost|FTK Imager|EnCase|Autopsy
+What is Wireshark commonly used for in computer forensics?|Disk imaging|Network traffic analysis|File recovery|Password cracking
+Which tool is widely used for memory analysis in computer forensics?|dd|Volatility|ProDiscover|Sleuth Kit
+In computer forensic methodology, what is the first step in the process?|Analysis|Collection|Reporting|Identification
+What does the acronym "ACPO" stand for in the context of computer forensic methodology?|Advanced Computer Processing Organization|Association of Certified Professional Observers|Association of Chief Police Officers|Advanced Cybersecurity Protocol Organization
+What is the purpose of the "Preservation" phase in computer forensic methodology?|Analyzing evidence|Documenting findings|Ensuring the integrity of evidence|Reporting the investigation
+What does "Chain of Custody" refer to in computer forensics?|A sequence of evidence collection steps|A secure log of evidence handling|A method of encryption|A type of computer virus
+Who is responsible for maintaining the Chain of Custody in a computer forensics investigation?|Only the forensic analyst|Only the law enforcement agency|Both the forensic analyst and law enforcement agency|The suspect
+What is the primary purpose of maintaining a Chain of Custody?|To hide evidence|To ensure the admissibility of evidence in court|To speed up the investigation process|To compromise the integrity of evidence
+What can compromise the Chain of Custody in a computer forensics investigation?|Secure storage procedures|Detailed documentation|Mishandling or tampering with evidence|Regular backups
+Which legal concept is closely associated with the Chain of Custody in computer forensics?|Habeas corpus|Exclusionary rule|Statute of limitations|Admissibility
+What is network forensics?|Physical security of networks|Monitoring and analyzing computer network traffic|Database management|Software development
+Why is network forensics important?|To develop new software|To identify and investigate security incidents|For physical security only|To manage databases
+In network forensics, what does the term "packet sniffing" refer to?|Capturing and analyzing network traffic|Installing antivirus software|Creating a virtual private network (VPN)|Configuring firewalls
+What is social engineering?|A programming language|A method of manipulating individuals to obtain confidential information|Network hardware|A type of encryption
+Which of the following is an example of a social engineering attack?|Firewall configuration|Phishing|IP addressing|Network monitoring
+What is pretexting in the context of social engineering?|Unauthorized access to a network|Creating a false scenario to obtain information|Configuring firewalls|Database management
+What does IP stand for in IP addressing?|Internet Protocol|Information Processing|Internal Programming|Internet Provider
+How many bits are there in an IPv4 address?|16 bits|32 bits|64 bits|128 bits
+Which of the following is a private IP address range?|192.168.0.1|172.16.1.1|10.0.0.1|All of the above
+What is a firewall used for in network security?|Monitoring network traffic|Encrypting data|Controlling incoming and outgoing network traffic|Managing IP addresses
+Which of the following is an intrusion detection system (IDS)?|Antivirus software|Firewall|Snort|VPN
+What does a proxy server do in network security?|Provides internet access|Filters and forwards network traffic|Encrypts data|Configures IP addresses
+In network forensics, what is the purpose of reconstructing network sessions?|To create a virtual private network|To analyze network traffic patterns|To understand the sequence of events during an incident|To configure firewalls
+What is a hash value used for in network forensics?|Encrypting data|Identifying unique files or data|Configuring routers|Managing IP addresses
+What is the role of a forensic analyst in network forensics?|Monitoring network traffic|Investigating security incidents and collecting evidence|Configuring firewalls|Developing software
+What is mobile forensics?|Analyzing mobile apps|Investigating digital evidence on mobile devices|Mobile network optimization|Mobile software development
+What is the purpose of mobile device imaging in forensics?|To optimize mobile networks|To create a backup of mobile apps|To capture and preserve the data on a mobile device|To develop mobile software
+Which of the following is a volatile data source in mobile forensics?|SIM card|Hard drive|External SD card|Cloud storage
+What is a Base Station in a cellular network?|Mobile device|Central server|Cell tower|Satellite
+What role does the Mobile Switching Center (MSC) play in a cellular network?|Manages mobile applications|Routes calls and manages connections|Controls mobile devices|Provides internet connectivity
+What is the function of the Home Location Register (HLR) in a cellular network?|Stores subscriber information and location|Manages mobile apps|Controls network security|Provides internet services
+What is 4G LTE in the context of cellular networks?|A mobile operating system|A network security protocol|A highspeed mobile data standard|A satellite communication system
+What is the primary advantage of 5G over previous cellular generations?|Faster data transfer rates|Better call quality|Longer battery life|Enhanced GPS accuracy
+Which cellular network type is characterized by its use of circuitswitched technology?|3G|4G LTE|2G|5G
+What is call detail record (CDR) in mobile forensics?|Records of mobile app installations|Information about phone calls and text messages|Data stored in the cloud|Mobile device configuration settings
+What type of evidence can be obtained from mobile location data?|Browser history|Call logs|Geographical movements of the device|App permissions
+What does SMS stand for in the context of mobile forensics?|Short Message Service|Subscriber Management System|Secure Mobile Storage|System Maintenance and Support
+Which of the following is a commonly used mobile forensic tool?|Photoshop|FTK Imager|Microsoft Excel|Adobe Premiere Pro
+What is the primary function of a mobile forensic tool like Cellebrite UFED?|Video editing|Data extraction and analysis from mobile devices|Network monitoring|Cloud storage management
+What is ADB (Android Debug Bridge) used for in mobile forensics?|Mobile app development|Connecting to and communicating with Android devices|Satellite communication|Network optimization
+What is "Jailbreaking" or "Rooting" in the context of mobile forensics?|Enhancing mobile network security|Unlocking a device to remove restrictions|Mobile app development|Optimizing battery life
+In a cellular network, what is the purpose of the Visitor Location Register (VLR)?|Provides internet services|Stores subscriber information and location temporarily|Manages mobile apps|Controls network security
+Which of the following is a characteristic of 3G networks?|Highspeed mobile data|Circuitswitched technology|Enhanced GPS accuracy|Video calling support
+What is the significance of IMSI (International Mobile Subscriber Identity) in mobile forensics?|Device serial number|Subscriber's unique identification number|Mobile network encryption key|Mobile app permissions
+Which mobile forensic tool is often used for logical analysis and extraction of data from iOS devices?|Oxygen Forensic Detective|Magnet AXIOM|XRY|Elcomsoft Phone Breaker
+What is the primary purpose of GrayKey in mobile forensics?|Mobile device imaging|SIM card analysis|Breaking iOS device passcodes|Cloud storage management
+What is the role of geotagging in mobile forensics?|Enhancing mobile network security|Embedding location information in media files|Optimizing battery life|Managing mobile apps
+What is the function of the Serving GPRS Support Node (SGSN) in a GPRS/EDGE network?|Manages mobile apps|Routes calls and manages connections|Controls network security|Handles packetswitched data services
+What is WiMAX in the context of cellular networks?|A 4G LTE standard|A satellite communication system|A highspeed mobile data standard|A wireless broadband technology
+What type of evidence can be extracted from mobile device call logs in forensic investigations?|Deleted text messages|Browser history|Time and date of calls|App source code`,K:"CCBABCBDCDBBBADABCBCDCBCADBCCABBDCBCAABBCBBBBBCBCABBCCCBBBBAACABBCBCBBDCAACBCBBBCCDBBBBDCCBCBCDBBABBBABDCCBCBBBCACBACACBCABBBBBDBACBDDC"}];
+let Q,MN,S,sk=0;
 const $=s=>document.querySelector(s),sh=a=>a.sort(()=>Math.random()-.5);
 let mod=-1,shuf=true,pool,i,sc,st,wr,lock,quick=false;
-const cs=$("#chips");["All 100",...MN].forEach((n,k)=>{const b=document.createElement("button");b.className="chip"+(k?"":" on");b.textContent=n;b.onclick=()=>{mod=k-1;[...cs.children].forEach(x=>x.classList.remove("on"));b.classList.add("on")};cs.append(b)});
+function bestShow(){try{const b=localStorage.getItem("b"+sk);$("#best").textContent=b?"Best score: "+b+"%":""}catch(e){}}
+function setSub(k){sk=k;try{localStorage.setItem("sub",k)}catch(e){}S=SUB[k];Q=S.R.split("\n").map((l,i)=>{const r=l.split("|");return{q:r[0],o:r.slice(1),a:"ABCD".indexOf(S.K[i]),m:S.cuts.filter(c=>i>=c).length}});MN=S.mods;mod=-1;$("#subt").textContent=S.n+" · "+S.c+" · "+Q.length+" MCQs";
+const cs=$("#chips");cs.innerHTML="";["All "+Q.length,...MN].forEach((n,j)=>{const b=document.createElement("button");b.className="chip"+(j?"":" on");b.textContent=n;b.onclick=()=>{mod=j-1;[...cs.children].forEach(x=>x.classList.remove("on"));b.classList.add("on")};cs.append(b)});
+const ss=$("#subs");ss.innerHTML="";SUB.forEach((s,j)=>{const b=document.createElement("button");b.className="chip"+(j==k?" on":"");b.textContent=s.n;b.onclick=()=>setSub(j);ss.append(b)});bestShow()}
 $("#sh").onclick=e=>{shuf=!shuf;e.target.textContent="🔀 Shuffle: "+(shuf?"ON":"OFF");e.target.classList.toggle("on",shuf)};
 $("#ten").onclick=e=>{quick=!quick;e.target.classList.toggle("on",quick)};
 $("#go").onclick=()=>{let l=Q.filter(x=>mod<0||x.m==mod);if(shuf||quick)sh(l);if(quick)l=l.slice(0,20);start(l)};
@@ -179,8 +465,8 @@ r.innerHTML=`<div class="tag" style="text-align:center">RESULT</div><div class="
 ${wr.length?`<button class="btn" id="rw" style="margin-bottom:10px">🔁 Retry ${wr.length} wrong</button>`:""}<button class="btn" id="ag">🏠 Home</button>${wr.length?'<div class="tag" style="margin-top:16px">REVIEW MISTAKES</div>':""}${wr.map(w=>`<div class="rv">${w.q}<br><s>${w.u}</s><br><em>✔ ${w.c}</em></div>`).join("")}`;
 if(p>=70)setTimeout(()=>{for(let z=0;z<4;z++)burst($(".ring"),30)},400);$("#ag").onclick=()=>{r.classList.add("hide");$("#home").classList.remove("hide")};
 if(wr.length)$("#rw").onclick=()=>start(sh(wr.map(w=>w.raw)));
-try{const b=+localStorage.getItem("b")||0;if(p>b)localStorage.setItem("b",p);$("#best").textContent="Best score: "+Math.max(b,p)+"%"}catch(e){}}
-try{const b=localStorage.getItem("b");if(b)$("#best").textContent="Best score: "+b+"%"}catch(e){}
+try{const b=+localStorage.getItem("b"+sk)||0;if(p>b)localStorage.setItem("b"+sk,p);$("#best").textContent="Best score: "+Math.max(b,p)+"%"}catch(e){}}
+setSub((()=>{try{const v=localStorage.getItem("sub");return v===null?1:+v}catch(e){return 1}})());
 const FX=document.createElement("div");FX.style.cssText="position:fixed;inset:0;pointer-events:none;z-index:9;overflow:hidden";document.body.append(FX);
 function burst(el,n=22){const C=["#39ff88","#00f5ff","#ff2bd6","#ffd23f"],r=el.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;for(let k=0;k<n;k++){const s=document.createElement("i"),c=C[k%4];s.style.cssText=`position:absolute;left:${x}px;top:${y}px;width:8px;height:8px;background:${c};box-shadow:0 0 10px ${c};border-radius:${k%2?"50%":"2px"}`;FX.append(s);const a=Math.random()*6.28,d=60+Math.random()*150;s.animate([{transform:"translate(0,0) rotate(0) scale(1)",opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d+70}px) rotate(${Math.random()*720}deg) scale(0)`,opacity:0}],{duration:800+Math.random()*500,easing:"cubic-bezier(.2,.8,.3,1)"}).onfinish=()=>s.remove()}}
 function pop(t,c){const d=document.createElement("div");d.textContent=t;d.style.cssText=`position:absolute;left:50%;top:32%;font:800 2rem system-ui;color:${c};text-shadow:0 0 20px ${c};white-space:nowrap`;FX.append(d);d.animate([{transform:"translate(-50%,0) scale(.3) rotateX(80deg)",opacity:0},{transform:"translate(-50%,-30px) scale(1.2) rotateX(0)",opacity:1,offset:.3},{transform:"translate(-50%,-110px) scale(1)",opacity:0}],{duration:1200}).onfinish=()=>d.remove()}
